@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #858f70;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        fill: #f1ebdd;
+      }
+
+      .cls-5 {
+        letter-spacing: .1em;
+      }
+
+      .cls-3 {
+        font-family: Montserrat-Regular, Montserrat;
+        font-size: 78.92px;
+        font-variation-settings: 'wght' 400;
+        letter-spacing: .5em;
+      }
+
+      .cls-4 {
+        font-family: CinzelRoman-Bold, Cinzel;
+        font-size: 170.42px;
+        font-variation-settings: 'wght' 700;
+        font-weight: 700;
+      }
+
+      .cls-6 {
+        letter-spacing: .09em;
+      }
+
+      .cls-7 {
+        letter-spacing: .1em;
+      }
+    </style>
+  </defs>
+  <g id="Symbol">
+    <g>
+      <g id="Halo">
+        <path class="cls-2" d="M310.35,926.5c44-204,327-204,371,0-57-180-315-180-371,0Z"/>
+      </g>
+      <g id="Petals">
+        <g>
+          <path id="Central-Petal" class="cls-2" d="M495.35,818.5c-22,46-43,92-24,126,11,22,20,45,24,63,4-18,13-41,24-63,19-34-2-80-24-126Z"/>
+          <path id="Upper-Left-Petal" class="cls-2" d="M376.35,899.5c32,12,62,29,74,48,12,21,22,43,30,63-24-24-47-36-64-51-18-16-31-42-40-60Z"/>
+          <path id="Upper-Right-Petal" class="cls-2" d="M614.35,899.5c-32,12-62,29-74,48-12,21-22,43-30,63,24-24,47-36,64-51,18-16,31-42,40-60Z"/>
+          <path id="Lower-Left-Petal" class="cls-2" d="M269.35,967.5c81-20,145,0,183,51l16,21c-58-33-85-20-103-20-26,2-52-27-96-52Z"/>
+          <path id="Lower-Right-Petal" class="cls-2" d="M721.35,967.5c-81-20-145,0-183,51l-16,21c58-33,85-20,103-20,26,2,52-27,96-52Z"/>
+        </g>
+      </g>
+      <g id="Stem-and-Leaves">
+        <path class="cls-1" d="M495.35,1144.5c-17-26-9-66-55-78-32-7-39,3-84-26,64-25,114-2,135,69v-69c0-6.67,1.33-12.33,4-17,2.67,4.67,4,10.33,4,17v69c21-71,71-94,135-69-45,29-52,19-84,26-46,12-38,52-55,78Z"/>
+      </g>
+      <g id="Fractured-Stone">
+        <g>
+          <path class="cls-2" d="M300.35,1150.5l12-18,103-35,40,16,31,32-25,5-61-31-100,31Z"/>
+          <path class="cls-2" d="M270.35,1198.5l19-30,111-42,50,29-18,22-24,21h-138Z"/>
+          <path class="cls-2" d="M432.35,1198.5l28-39,28-6-14,21-5,24h-37Z"/>
+          <path class="cls-2" d="M490.35,1198.5l-5-18,18-27,37-10,85,55h-135Z"/>
+          <path class="cls-2" d="M515.35,1137.5l21-24,41-16,116,44,29,57h-65l-113-64-29,3Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="Text">
+    <g>
+      <text class="cls-3" transform="translate(801.28 1113.34) scale(1.28 1)"><tspan x="0" y="0">LITHARCH</tspan></text>
+      <text class="cls-4" transform="translate(805.91 995.77) scale(1.13 1)"><tspan class="cls-5" x="0" y="0">XAI</tspan><tspan class="cls-6" x="363.51" y="0">R</tspan><tspan class="cls-7" x="505.81" y="0">E</tspan><tspan class="cls-5" x="629.88" y="0">N</tspan></text>
+    </g>
+  </g>
+</svg>
